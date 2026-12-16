@@ -1,19 +1,20 @@
 {
   "canvas": [
-    1680,
-    1370
+    1760,
+    1366
   ],
   "png": [
-    3360,
-    2740
+    3520,
+    2732
   ],
   "elements": {
-    "rectangle": 21,
-    "arrow": 15,
-    "text": 69
+    "rectangle": 32,
+    "text": 91,
+    "arrow": 19,
+    "line": 10
   },
   "all_text_font_family": 5,
-  "scope": "Logical architecture; solid baseline plus dashed dual-lane extension",
+  "scope": "Software stack, TT pin contract, and cycle-optimized Tiny-LPU microarchitecture (solid 1-lane base + dashed 2-lane extension)",
   "files": [
     "lpu4tt_architecture.png",
     "lpu4tt_architecture.svg",
