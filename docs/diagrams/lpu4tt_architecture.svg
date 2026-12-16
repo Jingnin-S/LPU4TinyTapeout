@@ -1,124 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1370" viewBox="0 0 1680 1370">
-<rect width="100%" height="100%" fill="white"/>
-<rect x="40" y="145" width="1600" height="185" rx="20" fill="#edf1f7" stroke="#b8c6d8" stroke-width="2" />
-<rect x="40" y="505" width="1600" height="620" rx="20" fill="#edf5fc" stroke="#92b5d8" stroke-width="2" />
-<rect x="1280" y="600" width="310" height="280" rx="14" fill="#f7fbff" stroke="#a7c3df" stroke-width="2" />
-<polyline points="330,250 405,250" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="405.00,250.00 394.00,245.00 394.00,255.00" fill="#2563eb"/>
-<polyline points="745,250 820,250" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="820.00,250.00 809.00,245.00 809.00,255.00" fill="#2563eb"/>
-<polyline points="1140,250 1215,250" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="1215.00,250.00 1204.00,245.00 1204.00,255.00" fill="#2563eb"/>
-<polyline points="1410,310 1410,365" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="1410.00,365.00 1415.00,354.00 1405.00,354.00" fill="#2563eb"/>
-<polygon points="1410.00,310.00 1405.00,321.00 1415.00,321.00" fill="#2563eb"/>
-<polyline points="220,450 220,620" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="220.00,620.00 225.00,609.00 215.00,609.00" fill="#2563eb"/>
-<polyline points="365,700 420,700" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="420.00,700.00 409.00,695.00 409.00,705.00" fill="#2563eb"/>
-<polyline points="870,700 930,700" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="930.00,700.00 919.00,695.00 919.00,705.00" fill="#2563eb"/>
-<polyline points="1210,690 1300,690" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="1300.00,690.00 1289.00,685.00 1289.00,695.00" fill="#2563eb"/>
-<polyline points="1210,715 1240,715 1240,810 1300,810" fill="none" stroke="#b96716" stroke-width="3" stroke-linejoin="round" stroke-dasharray="10 7"/>
-<polygon points="1300.00,810.00 1289.00,805.00 1289.00,815.00" fill="#b96716"/>
-<polyline points="1570,685 1620,685 1620,995 1590,995" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="1590.00,995.00 1601.00,1000.00 1601.00,990.00" fill="#2563eb"/>
-<polyline points="1435,855 1435,945" fill="none" stroke="#b96716" stroke-width="3" stroke-linejoin="round" stroke-dasharray="10 7"/>
-<polygon points="1435.00,945.00 1440.00,934.00 1430.00,934.00" fill="#b96716"/>
-<polyline points="1280,995 900,995 900,815 870,815" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="870.00,815.00 881.00,820.00 881.00,810.00" fill="#2563eb"/>
-<polyline points="420,805 390,805 390,985 365,985" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
-<polygon points="365.00,985.00 376.00,990.00 376.00,980.00" fill="#2563eb"/>
-<polyline points="75,985 55,985 55,405 70,405" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" />
-<polygon points="70.00,405.00 59.00,400.00 59.00,410.00" fill="#0f766e"/>
-<polyline points="365,645 390,645 390,575 1070,575 1070,620" fill="none" stroke="#718096" stroke-width="2" stroke-linejoin="round" stroke-dasharray="10 7"/>
-<polygon points="1070.00,620.00 1075.00,609.00 1065.00,609.00" fill="#718096"/>
-<text x="65.00" y="73.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700" fill="#17324d">LPU4tt: Software Stack and Tiny-LPU Architecture</text>
-<text x="68.00" y="122.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="400" fill="#718096">W4A4: 4-bit weights and activations; ACC32: 32-bit integer accumulation</text>
-<text x="65.00" y="172.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#718096">Host software</text>
-<rect x="70" y="200" width="260" height="105" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="92.93" y="248.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">SGLang / PyTorch</text>
-<text x="98.48" y="279.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">Linear graph / tensors</text>
-<rect x="405" y="185" width="340" height="125" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="518.42" y="228.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Compiler</text>
-<text x="448.62" y="259.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">Numeric contract; M/K tiles</text>
-<text x="441.52" y="288.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">Bank layout; reuse; schedule</text>
-<rect x="820" y="185" width="320" height="125" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="931.21" y="228.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">ISA v0.1</text>
-<text x="856.26" y="259.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">LOAD / STORE / MVM / END</text>
-<text x="853.71" y="288.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">4B/8B headers + LOAD data</text>
-<rect x="1215" y="185" width="395" height="125" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="1328.40" y="228.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Host Runtime</text>
-<text x="1265.99" y="259.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">Quant/dequant; bias; nonlinear</text>
-<text x="1261.38" y="288.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">Pack byte stream / decode result</text>
-<text x="1120.00" y="353.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#718096">Commands, data and results</text>
-<rect x="70" y="365" width="1540" height="85" rx="15" fill="#e6f3f0" stroke="#0f766e" stroke-width="2" />
-<text x="622.59" y="403.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#0f766e">TT GPIO / ready-valid byte interface</text>
-<text x="514.38" y="437.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#17324d">8-bit RX/TX; valid/ready handshake; start / busy / done / error</text>
-<text x="80.00" y="569.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#2563eb">Commands /</text>
-<text x="80.00" y="599.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#2563eb">LOAD data</text>
-<text x="70.00" y="489.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#0f766e">Results / status</text>
-<text x="420.00" y="550.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700" fill="#17324d">Tiny-LPU digital core / one clock</text>
-<text x="1190.00" y="544.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#b96716">Dashed: second-lane extension</text>
-<rect x="75" y="620" width="290" height="170" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="98.74" y="671.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">RX / Check / Control</text>
-<text x="101.19" y="699.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="400" fill="#17324d">Assemble header; dispatch op</text>
-<text x="93.08" y="728.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="400" fill="#17324d">Range / alignment / alias checks</text>
-<text x="98.27" y="757.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="400" fill="#17324d">M/K groups; reset / ena / errors</text>
-<rect x="420" y="610" width="450" height="230" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="479.94" y="653.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#2563eb">4-bank Scratchpad + Valid</text>
-<rect x="442" y="678" width="95" height="70" rx="15" fill="#dcecff" stroke="#2563eb" stroke-width="2" />
-<text x="447.82" y="708.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Bank 0</text>
-<text x="477.60" y="739.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">1R</text>
-<rect x="547" y="678" width="95" height="70" rx="15" fill="#dcecff" stroke="#2563eb" stroke-width="2" />
-<text x="552.82" y="708.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Bank 1</text>
-<text x="582.60" y="739.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">1R</text>
-<rect x="652" y="678" width="95" height="70" rx="15" fill="#dcecff" stroke="#2563eb" stroke-width="2" />
-<text x="657.82" y="708.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Bank 2</text>
-<text x="687.60" y="739.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">1R</text>
-<rect x="757" y="678" width="95" height="70" rx="15" fill="#dcecff" stroke="#2563eb" stroke-width="2" />
-<text x="762.82" y="708.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Bank 3</text>
-<text x="792.60" y="739.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">1R</text>
-<text x="440.00" y="790.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">Sync read: 1 cycle; valid bit / byte</text>
-<text x="440.00" y="821.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#17324d">LOAD/WB share one 1B/clock write port</text>
-<text x="365.00" y="686.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#2563eb">LOAD</text>
-<text x="883.00" y="685.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="400" fill="#2563eb">Read</text>
-<text x="690.00" y="567.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#718096">Control / valid</text>
-<rect x="930" y="620" width="280" height="140" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="949.69" y="656.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Gather / Arbitration</text>
-<text x="955.15" y="685.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#17324d">Bank arbitration; broadcast</text>
-<text x="992.44" y="714.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#17324d">Collect A / W0 / W1</text>
-<text x="971.11" y="743.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#17324d">Read seed32 for ACCUM</text>
-<text x="1218.00" y="678.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#2563eb">A,W0</text>
-<text x="1160.00" y="803.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#b96716">A,W1</text>
-<text x="1300.00" y="631.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#2563eb">MAC pipeline</text>
-<rect x="1300" y="640" width="270" height="90" rx="15" fill="#e6f4eb" stroke="#24704b" stroke-width="2" />
-<text x="1394.89" y="680.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#24704b">Lane 0</text>
-<text x="1339.14" y="711.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">INT4 x INT4 -&gt; ACC32</text>
-<rect x="1300" y="765" width="270" height="90" rx="15" fill="#fff2df" stroke="#b96716" stroke-width="2" stroke-dasharray="10 7"/>
-<text x="1322.77" y="805.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#b96716">Lane 1 (extension)</text>
-<text x="1339.14" y="836.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">INT4 x INT4 -&gt; ACC32</text>
-<text x="1500.00" y="915.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#2563eb">ACC32</text>
-<rect x="1280" y="945" width="310" height="100" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-<text x="1372.62" y="990.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#2563eb">Writeback</text>
-<text x="1326.77" y="1024.50" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#17324d">raw32 or final SAT16</text>
-<text x="950.00" y="974.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#2563eb">Serialized writeback: 1B/clock</text>
-<rect x="75" y="925" width="290" height="120" rx="15" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
-<text x="153.37" y="966.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#0f766e">STORE / TX</text>
-<text x="103.83" y="995.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#17324d">Sync read -&gt; response bytes</text>
-<text x="93.78" y="1024.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#17324d">Hold data under backpressure</text>
-<text x="280.00" y="868.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="400" fill="#0f766e">STORE read</text>
-<text x="440.00" y="948.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="23" font-weight="700" fill="#718096">Datapath notes</text>
-<text x="440.00" y="986.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#718096">Broadcast A; each lane reads its own weights.</text>
-<text x="440.00" y="1023.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#718096">Serialize conflicts; conflict-free core issue II=1.</text>
-<text x="440.00" y="1060.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#718096">Keep partial sums raw32; SAT16 only at the end.</text>
-<rect x="70" y="1160" width="720" height="75" rx="15" fill="#e6f4eb" stroke="#24704b" stroke-width="2" />
-<text x="287.95" y="1193.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#24704b">Qualified macro profile</text>
-<text x="214.83" y="1226.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#17324d">64B = 4 x 16B; Lane 0; SKY130A user macro</text>
-<rect x="825" y="1160" width="785" height="75" rx="15" fill="#fff2df" stroke="#b96716" stroke-width="2" />
-<text x="1016.57" y="1193.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#b96716">Modeling / expansion candidates</text>
-<text x="958.20" y="1224.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#17324d">128B = 4 x 32B, two lanes; 192B = 4 x 48B, longer-K study</text>
-<text x="70.00" y="1285.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#718096">Scope: CPU SGLang connects to the C++ device model; physical GPIO driver and silicon bring-up remain future work.</text>
-<text x="70.00" y="1325.00" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#718096">Clock: 100MHz is internal macro STA; nominal external input pad rating is ~66MHz. No PLL or CDC in this design.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1366" viewBox="0 0 1760 1366">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="1224" y="22" width="488" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="48" y="124" width="1664" height="180" rx="18" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="48" y="348" width="1664" height="118" rx="18" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <rect x="48" y="526" width="1664" height="598" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="1348" y="618" width="316" height="272" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text x="52.00" y="58.64" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="700" fill="#0f172a">LPU4tt: Software Stack and Tiny-LPU Microarchitecture</text>
+  <text x="54.00" y="93.20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="400" fill="#475569">ISA v0.1   |   Signed W4A4 dual-nibble MAC -&gt; INT32 accumulation (raw32 / SAT16)   |   Single-clock RTL</text>
+  <polyline points="1242.00,46.00 1281.00,46.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1284.00,46.00 1275.00,41.50 1275.00,50.50" fill="#1d4ed8"/>
+  <text x="1294.00" y="51.36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">Base 1-lane datapath</text>
+  <polyline points="1474.00,46.00 1513.00,46.00" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 7"/>
+  <polygon points="1516.00,46.00 1507.00,41.50 1507.00,50.50" fill="#c2410c"/>
+  <text x="1526.00" y="51.36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#c2410c">2-lane ext. (Lane 1)</text>
+  <polyline points="1242.00,82.00 1281.00,82.00" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1284.00,82.00 1275.00,77.50 1275.00,86.50" fill="#0f766e"/>
+  <text x="1294.00" y="87.36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#0f766e">TT GPIO pin / byte I/O</text>
+  <polyline points="1474.00,82.00 1513.00,82.00" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <polygon points="1516.00,82.00 1507.00,77.50 1507.00,86.50" fill="#64748b"/>
+  <text x="1526.00" y="87.36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#64748b">FSM dispatch / check</text>
+  <text x="72.00" y="153.28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#334155">HOST SOFTWARE &amp; COMPILER STACK</text>
+  <text x="1152.00" y="152.36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#475569">Graph control, scales, nonlinear ops &amp; KV state remain on host</text>
+  <rect x="72" y="170" width="340" height="116" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="242.00" y="201.16" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#1d4ed8">SGLang / PyTorch</text>
+  <line x1="88.00" y1="213.00" x2="396.00" y2="213.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="242.00" y="245.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">torch.export &amp; ReplicatedLinear</text>
+  <text x="242.00" y="272.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">Linear operator graphs &amp; tensors</text>
+  <polyline points="412.00,228.00 461.00,228.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="464.00,228.00 452.00,222.50 452.00,233.50" fill="#1d4ed8"/>
+  <rect x="464" y="170" width="380" height="116" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="654.00" y="201.16" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#1d4ed8">Compiler (tinylpu_compiler)</text>
+  <line x1="480.00" y1="213.00" x2="828.00" y2="213.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="654.00" y="245.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">Relax lowering; M/K tile search</text>
+  <text x="654.00" y="272.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">Bank4 vs packed layout &amp; schedule</text>
+  <polyline points="844.00,228.00 893.00,228.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="896.00,228.00 884.00,222.50 884.00,233.50" fill="#1d4ed8"/>
+  <rect x="896" y="170" width="360" height="116" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="1076.00" y="201.16" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#1d4ed8">ISA v0.1 Command Stream</text>
+  <line x1="912.00" y1="213.00" x2="1240.00" y2="213.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="1076.00" y="245.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">4B LOAD / STORE / END; 8B MVM</text>
+  <text x="1076.00" y="272.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">In-order stream + literal bytes</text>
+  <polyline points="1256.00,228.00 1305.00,228.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1308.00,228.00 1296.00,222.50 1296.00,233.50" fill="#1d4ed8"/>
+  <rect x="1308" y="170" width="380" height="116" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="1498.00" y="201.16" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#1d4ed8">Host Runtime (DeviceRuntime)</text>
+  <line x1="1324.00" y1="213.00" x2="1672.00" y2="213.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="1498.00" y="245.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">Quantize/pack INT4; decode results</text>
+  <text x="1498.00" y="272.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#334155">Bias, dequant, nonlinear &amp; host ops</text>
+  <polyline points="1498.00,289.00 1498.00,345.00" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1498.00,348.00 1503.50,336.00 1492.50,336.00" fill="#0f766e"/>
+  <polygon points="1498.00,286.00 1492.50,298.00 1503.50,298.00" fill="#0f766e"/>
+  <rect x="1161.234375" y="304.0" width="297.53125" height="26" rx="8" fill="#ffffff" stroke="#5eead4" stroke-width="1"/>
+  <text x="1310.00" y="322.90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#0f766e">Commands, LOAD literals &amp; STORE bytes</text>
+  <text x="72.00" y="375.28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#0f766e">TINY TAPEOUT PIN WRAPPER (tt_um_tinylpu_v1)  —  8-bit Ready/Valid Byte Stream</text>
+  <text x="1284.00" y="374.36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#0f766e">uio_oe = 0x7c when enabled; sync reset</text>
+  <rect x="72" y="392" width="528" height="56" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="336.00" y="427.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Data Buses:  ui_in[7:0] RX byte   |   uo_out[7:0] TX byte</text>
+  <rect x="624" y="392" width="520" height="56" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="884.00" y="427.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Handshake:  uio[3:0] valid / ready   |   uio[7] start</text>
+  <rect x="1168" y="392" width="520" height="56" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="1428.00" y="427.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Status &amp; Clock:  uio[6:4] err/done/busy   |   clk, rst_n, ena</text>
+  <text x="476.00" y="556.16" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#0f172a">TINY-LPU DIGITAL CORE  (tinylpu_device, single synchronous clock, no instruction RAM)</text>
+  <polyline points="140.00,1030.00 104.00,1030.00 104.00,469.00" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="104.00,466.00 98.50,478.00 109.50,478.00" fill="#0f766e"/>
+  <rect x="58.7890625" y="484.0" width="90.421875" height="26" rx="8" fill="#ffffff" stroke="#5eead4" stroke-width="1"/>
+  <text x="104.00" y="502.90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#0f766e">TX &amp; status</text>
+  <polyline points="278.00,466.00 278.00,615.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="278.00,618.00 283.50,606.00 272.50,606.00" fill="#1d4ed8"/>
+  <rect x="231.359375" y="484.0" width="93.28125" height="26" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="278.00" y="502.90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#1d4ed8">RX &amp; LOAD</text>
+  <polyline points="364.00,618.00 364.00,588.00 1142.00,588.00 1142.00,615.00" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <polygon points="1142.00,618.00 1147.50,606.00 1136.50,606.00" fill="#64748b"/>
+  <rect x="651.625" y="575.0" width="202.75" height="26" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="753.00" y="593.90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#64748b">FSM dispatch &amp; valid check</text>
+  <rect x="140" y="618" width="276" height="272" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="278.00" y="648.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">RX / Header Check / FSM</text>
+  <line x1="156.00" y1="660.00" x2="400.00" y2="660.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="278.00" y="732.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Frame 4B / 8B ISA headers</text>
+  <text x="278.00" y="766.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">13b range, align &amp; alias checks</text>
+  <text x="278.00" y="800.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">INIT / SEED / CORE / WB loop</text>
+  <text x="278.00" y="834.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Sync reset, enable &amp; sticky fault</text>
+  <polyline points="416.00,754.00 473.00,754.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="476.00,754.00 464.00,748.50 464.00,759.50" fill="#1d4ed8"/>
+  <text x="446.00" y="737.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">LOAD</text>
+  <text x="446.00" y="776.40" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#475569">1B/clk</text>
+  <rect x="476" y="618" width="464" height="272" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="708.00" y="648.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">4-Bank Scratchpad + Valid</text>
+  <line x1="492.00" y1="660.00" x2="924.00" y2="660.00" stroke="#bfdbfe" stroke-width="1"/>
+  <rect x="498" y="676" width="96" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="546.00" y="703.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">Bank 0</text>
+  <text x="546.00" y="725.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400" fill="#334155">addr%4 = 0</text>
+  <text x="546.00" y="746.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#0f172a">1R + 1W + V</text>
+  <rect x="606" y="676" width="96" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="654.00" y="703.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">Bank 1</text>
+  <text x="654.00" y="725.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400" fill="#334155">addr%4 = 1</text>
+  <text x="654.00" y="746.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#0f172a">1R + 1W + V</text>
+  <rect x="714" y="676" width="96" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="762.00" y="703.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">Bank 2</text>
+  <text x="762.00" y="725.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400" fill="#334155">addr%4 = 2</text>
+  <text x="762.00" y="746.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#0f172a">1R + 1W + V</text>
+  <rect x="822" y="676" width="96" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="870.00" y="703.28" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">Bank 3</text>
+  <text x="870.00" y="725.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400" fill="#334155">addr%4 = 3</text>
+  <text x="870.00" y="746.44" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#0f172a">1R + 1W + V</text>
+  <text x="708.00" y="792.32" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">1 valid bit/byte (uninitialized read -&gt; sticky fault)</text>
+  <text x="708.00" y="824.32" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Sync read: 4x 8b/clk (1-cycle latency, rd_en[3:0])</text>
+  <text x="708.00" y="856.32" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="700" fill="#0f172a">Parallel write: wr_en[3:0] (1B LOAD; up to 4B WB)</text>
+  <polyline points="940.00,754.00 997.00,754.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1000.00,754.00 988.00,748.50 988.00,759.50" fill="#1d4ed8"/>
+  <text x="970.00" y="737.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">4x 8b</text>
+  <text x="970.00" y="776.40" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#475569">read+V</text>
+  <rect x="1000" y="618" width="284" height="272" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="1142.00" y="648.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">Gather / Arbiter &amp; Seed</text>
+  <line x1="1016.00" y1="660.00" x2="1268.00" y2="660.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="1142.00" y="732.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Priority: A &gt; W0 &gt; W1</text>
+  <text x="1142.00" y="766.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Broadcast shared A byte</text>
+  <text x="1142.00" y="800.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">2-slot packet overlap buffer</text>
+  <text x="1142.00" y="834.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">ACCUM seed: 4-bank 32b read</text>
+  <polyline points="1284.00,706.00 1361.00,706.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1364.00,706.00 1352.00,700.50 1352.00,711.50" fill="#1d4ed8"/>
+  <text x="1316.00" y="694.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">A, W0</text>
+  <polyline points="1284.00,821.00 1361.00,821.00" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 7"/>
+  <polygon points="1364.00,821.00 1352.00,815.50 1352.00,826.50" fill="#c2410c"/>
+  <text x="1316.00" y="809.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="700" fill="#c2410c">A, W1</text>
+  <text x="1506.00" y="647.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#0f172a">Dual-Nibble MAC Pipeline</text>
+  <rect x="1364" y="659" width="284" height="96" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="1506.00" y="686.74" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="700" fill="#15803d">Lane 0 (base)</text>
+  <text x="1506.00" y="714.86" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">2x (INT4 x INT4) -&gt; 9b + -&gt; ACC32</text>
+  <text x="1506.00" y="738.86" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">Low &amp; high nibbles (2 K-elems/clk)</text>
+  <rect x="1364" y="772" width="284" height="98" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="1506.00" y="800.74" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="700" fill="#c2410c">Lane 1 (2-lane extension)</text>
+  <text x="1506.00" y="828.86" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">2x (INT4 x INT4) -&gt; 9b + -&gt; ACC32</text>
+  <text x="1506.00" y="852.86" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">Shared A byte; row+1 weight W1</text>
+  <polyline points="526.00,890.00 526.00,924.00 278.00,924.00 278.00,955.00" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="278.00,958.00 283.50,946.00 272.50,946.00" fill="#0f766e"/>
+  <rect x="289.1640625" y="911.0" width="225.671875" height="26" rx="8" fill="#ffffff" stroke="#5eead4" stroke-width="1"/>
+  <text x="402.00" y="929.90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#0f766e">STORE read-ahead (2 + N clks)</text>
+  <polyline points="1412.00,958.00 1412.00,924.00 884.00,924.00 884.00,893.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="884.00,890.00 878.50,902.00 889.50,902.00" fill="#1d4ed8"/>
+  <rect x="1003.9765625" y="911.0" width="288.046875" height="26" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="1148.00" y="929.90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#1d4ed8">Parallel writeback: wr_en[3:0] (1 lane/clk)</text>
+  <polyline points="1538.00,870.00 1538.00,955.00" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 7"/>
+  <polygon points="1538.00,958.00 1543.50,946.00 1532.50,946.00" fill="#c2410c"/>
+  <text x="1454.00" y="926.40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#c2410c">L1 ACC32</text>
+  <polyline points="1648.00,707.00 1688.00,707.00 1688.00,1030.00 1667.00,1030.00" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="1664.00,1030.00 1676.00,1035.50 1676.00,1024.50" fill="#1d4ed8"/>
+  <text x="1606.00" y="926.40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">L0 ACC32</text>
+  <rect x="140" y="958" width="276" height="144" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="278.00" y="988.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#0f766e">Read-Ahead STORE / TX</text>
+  <line x1="156.00" y1="1000.00" x2="400.00" y2="1000.00" stroke="#99f6e4" stroke-width="1"/>
+  <text x="278.00" y="1045.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Prefetch next bank ahead of TX</text>
+  <text x="278.00" y="1073.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Hold uo_out &amp; valid on stall</text>
+  <rect x="476" y="958" width="808" height="144" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text x="880.00" y="987.24" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="700" fill="#64748b">Datapath &amp; Cycle Contract (Current Cycle-Optimized RTL)</text>
+  <line x1="492.00" y1="999.00" x2="1268.00" y2="999.00" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="498.00" y="1032.32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">MVM core: ceil(K/2) byte rounds + 3 drain clocks (conflict-free II=1 -&gt; 2 K-elements/lane/clk)</text>
+  <text x="498.00" y="1059.32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Bank parallelism: ACCUM seed in 1 + lanes clocks; writeback in 1 clk/lane (-35% mean clocks)</text>
+  <text x="498.00" y="1086.32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">Numeric contract: signed W4A4 -&gt; wrap32 feedback ACC32; raw32 partial sums; final SAT16</text>
+  <rect x="1348" y="958" width="316" height="144" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="1506.00" y="988.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">Parallel Writeback</text>
+  <line x1="1364.00" y1="1000.00" x2="1648.00" y2="1000.00" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="1506.00" y="1045.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">raw32 (4 banks) or SAT16 (2 banks)</text>
+  <text x="1506.00" y="1073.82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" fill="#334155">1 clock / active lane</text>
+  <rect x="48" y="1146" width="816" height="114" rx="15" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="456.00" y="1182.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#15803d">Public Default &amp; SKY130A Macro Baseline  (64B = 4 x 16B, Lane 0)</text>
+  <text x="456.00" y="1210.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">v0.2.1 RTL: 4x2 SKY130A macro qualified @ 100 MHz internal STA, 9-corner slacks, DRC/LVS &amp; precheck</text>
+  <text x="456.00" y="1235.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">Current RTL: cycle-optimized datapath verified in pin-accurate RTL/cocotb; physical flow pending</text>
+  <rect x="896" y="1146" width="816" height="114" rx="15" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="1304.00" y="1182.20" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" fill="#c2410c">Parameterized RTL &amp; Exploration Profiles  (128B / 192B / 256B)</text>
+  <text x="1304.00" y="1210.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">128B (4 x 32B) &amp; 256B (4 x 64B) x 1-2 lanes: 420 records / 581,742 cycles matched to C++ model</text>
+  <text x="1304.00" y="1235.36" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#334155">192B (4 x 48B) longer-K candidate; optional INT8 ISA &amp; FP16/BF16 numerical reference baselines</text>
+  <text x="52.00" y="1299.28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#475569">Scope: CPU SGLang ReplicatedLinear executes against the cycle-accurate C++ device model; physical GPIO host driver and silicon bring-up remain future work.</text>
+  <text x="52.00" y="1331.28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" fill="#475569">Clocking: 100 MHz is internal macro STA (v0.2.1); nominal Tiny Tapeout external input pad rating is ~66 MHz. One external clock; no PLL or CDC.</text>
 </svg>

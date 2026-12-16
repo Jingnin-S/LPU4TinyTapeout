@@ -1,13 +1,18 @@
 # Architecture figure
 
-The PNG is the README preview; the SVG is a scalable vector export.
-The Excalidraw file has 105 individually editable elements. Drag it into
+The PNG (`3520 x 2732`, 4x supersampled) is the README preview; the SVG is a
+scalable live-text vector export with `text-anchor="middle"` centering across platforms.
+The Excalidraw file has 152 individually editable elements. Drag it into
 https://excalidraw.com to edit; all text uses Excalidraw font family 5.
 
-Solid paths show the one-lane base. Orange dashed paths show the second-lane
-extension. The 64B qualified macro and 128B/192B candidates are labeled separately.
+Solid blue paths show the one-lane base datapath, solid teal paths show the
+Tiny Tapeout GPIO byte/pin interface and read-ahead `STORE / TX` return path,
+amber dashed paths show the second-lane extension (`Lane 1`), and slate dotted
+paths show FSM dispatch and validation control. The 64B qualified macro baseline
+(v0.2.1 RTL) and parameterized 128B/192B/256B profiles are labeled separately.
 
-The optional generator is scripts/draw_architecture.py. It needs
-requirements-diagram.txt and Noto Sans CJK Regular/Bold font collections at the
-paths recorded in the script. Noto supplies Latin glyphs for this English figure.
-Figure generation is separate from model/RTL tests and the default CI.
+The generator is `scripts/draw_architecture.py` (`requirements-diagram.txt`).
+It resolves sans-serif TrueType/OpenType fonts across macOS (`Helvetica Neue` /
+`Arial`) and Linux (`Noto Sans CJK` / `DejaVu Sans`), and enforces automated
+text-bounds and non-overlap checks. Figure generation remains separate from
+model/RTL tests and default CI.

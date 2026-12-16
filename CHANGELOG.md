@@ -13,6 +13,9 @@ model and `no_stall_cycles` change together, so cycle counts differ from v0.2.1.
   initialization (header + 2).
 - STORE: reads ahead of the registered TX byte (count + 2 clocks, was 3 per byte).
 - Writeback: one write per bank and clock, so one clock per lane.
+- Architecture diagram: refreshed `docs/diagrams/lpu4tt_architecture.{png,svg,excalidraw,json}`
+  and `scripts/draw_architecture.py` to match the cycle-optimized datapath,
+  per-bank `wr_en[3:0]` writes, dual-nibble MAC pipeline, and TT pin contract.
 
 The 72-configuration device experiment takes 23% to 44% fewer clocks (mean 35%)
 with identical plans, wire bytes and results. The 64B/one-lane M8/K64/batch8
